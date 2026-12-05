@@ -125,7 +125,8 @@ function DepthLadder({
   const levels = [
     { n: 1, key: "glance", available: true },
     { n: 2, key: "brief", available: !!node.brief },
-    { n: 3, key: "deep", available: !!node.deep },
+    // Always reachable: a leaf still explains that it is the end of the branch.
+    { n: 3, key: "deep", available: true },
   ];
 
   return (
