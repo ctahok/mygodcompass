@@ -21,6 +21,43 @@ Rather than forcing users into rigid religious boxes, **The Ontological Compass*
 
 - **"Who Wants to Become a Muslim?" Quiz** (`/{locale}/quiz`): A 20-question educational multiple-choice quiz grounded in classical Islamic sources (Sahih al-Bukhari, Sahih Muslim, Tabari, Ibn Kathir).
 
+- **The Atlas** (`/{locale}/atlas`): A source-bearing, drill-down map of traditions and branches. The first atlas covers Islam — 73 nodes, four levels deep — with a depth ladder (glance → brief → deep) and a counting panel that shows how the "73 sects" figure changes with each definition.
+
+---
+
+## The Atlas
+
+The Atlas is a separate surface from the interview: a map you can drill into, level by
+level, without losing the thread.
+
+- **73 nodes** across Sunni, Shia, Ibadi/Khariji, Mu'tazila, early theological currents,
+  Sufi orders, modern movements and neighbouring religions.
+- **Four levels**: tradition → family → branch → school. Every node has its own URL
+  (`/en/atlas/islam/sunni/hanafi`), breadcrumbs and a sibling switcher.
+- **Status as data**: `living`, `extinct`, `contested`, `separate religion`. Extinct
+  groups are kept visible because they are evidence that any count is historical.
+- **Depth ladder**: glance (one line) → brief (a paragraph) → deep (history, doctrine,
+  internal debates), persisted locally, with sources on every node.
+- **Counting panel** (`/atlas`): recomputes the total under six definitions — all nodes,
+  living branches, confessional families, law and creed schools, Sufi orders, extinct
+  groups — and explains the 73-sects hadith, who claimed to be the saved sect, and why
+  Ibn Hazm rejected the report.
+
+"73 branches" comes from a hadith, not a census; classical authors who accepted it
+either padded their taxonomies to reach 73 or read the number as hyperbole. The Atlas
+therefore shows the map *and* the arithmetic behind it.
+
+Research note and upgrade plan: [docs/islam-73-research.md](docs/islam-73-research.md).
+
+### Atlas data model
+
+`src/data/atlas/types.ts` defines a `Branch`: id, parent, optional extra parents,
+localized name/glance/brief/deep, status, kind, era, place, `split` (why it separated
+from its parent), distinctives, texts, figures and sources. Long-form text lives in
+`src/data/atlas/islam/deep.ts` and is merged onto the nodes, so structure and prose stay
+separate. `validate:atlas` checks ids, parents, cycles, source URLs, depth and counts,
+and runs automatically before every build.
+
 ---
 
 ## Key Features
@@ -56,7 +93,8 @@ mygodcompass/
 │   ├── components/         # UI components (Wizard, QuestionCard, MermaidMap, etc.)
 │   ├── data/
 │   │   ├── ontology.ts     # 46-node graph schema & relationship definitions
-│   │   └── termDefinitions.ts # 130+ philosophical term definitions
+│   │   ├── termDefinitions.ts # 130+ philosophical term definitions
+│   │   └── atlas/          # Branch schema + 73-node Islamic atlas (EN/RU)
 │   ├── lib/                # i18n configuration and tree layout algorithms
 │   └── store/              # Zustand wizard state & profile scoring logic
 └── tests/                  # Navigation & ontology integrity test suites
@@ -86,6 +124,9 @@ Open [http://localhost:3000](http://localhost:3000) in your browser. The app wil
 ### Testing & Verification
 
 ```bash
+# Validate the atlas data (runs automatically before build)
+npm run validate:atlas
+
 # Run unit tests
 npx vitest run
 
@@ -109,6 +150,7 @@ The application is configured as a static export (`output: "export"` in `next.co
 ## Documentation
 
 - **[PRD.md](./PRD.md)** — Product Requirements Document: functional/non-functional requirements, acceptance criteria for the current release.
+- **[docs/islam-73-research.md](./docs/islam-73-research.md)** — Research note on the "73 sects" hadith and the Atlas upgrade plan.
 - **[english_translations.md](./english_translations.md)** — English copy review notes.
 - **[AZ_translation_review.md](./AZ_translation_review.md)** — Azerbaijani translation review notes.
 

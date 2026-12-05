@@ -1,0 +1,267 @@
+import type { Branch } from "../types";
+
+const W = (slug: string) => `https://en.wikipedia.org/wiki/${slug}`;
+
+export const MODERN: Branch[] = [
+  {
+    id: "modern_movements",
+    parentId: "islam",
+    name: { en: "Modern movements", ru: "Современные движения" },
+    kind: "current",
+    status: "extant",
+    era: "19th–21st c. CE",
+    place: { en: "Global", ru: "Весь мир" },
+    glance: {
+      en: "Movements formed by modernity, print, empire and mass education.",
+      ru: "Движения, сформированные современностью, печатью, империей и массовым образованием.",
+    },
+    brief: {
+      en: "A container node for movements that do not fit the classical schools: messianic claims, scriptural minimalism, Black religious nationalism, and reformist rationalism. Their status as 'Muslim' is often contested by others — the atlas records that contest rather than settling it.",
+      ru: "Служебный узел для движений, не вписывающихся в классические школы: мессианские притязания, минимализм Писания, чёрный религиозный национализм и реформистский рационализм. Их «мусульманский» статус часто оспаривается другими — атлас фиксирует спор, не разрешая его.",
+    },
+    sources: [{ title: "Islamic schools and branches § Later movements — Wikipedia", url: W("Islamic_schools_and_branches"), kind: "encyclopedia" }],
+  },
+  {
+    id: "ahmadiyya",
+    parentId: "modern_movements",
+    name: { en: "Ahmadiyya", ru: "Ахмадийя" },
+    kind: "movement",
+    status: "contested",
+    era: "1889 CE",
+    place: { en: "Qadian, Punjab; global", ru: "Кадиан, Пенджаб; весь мир" },
+    glance: {
+      en: "A messianic movement founded by Mirza Ghulam Ahmad, rejected as non-Muslim by Pakistan.",
+      ru: "Мессианское движение, основанное Мирзой Гуламом Ахмадом и объявленное в Пакистане немусульманским.",
+    },
+    brief: {
+      en: "Mirza Ghulam Ahmad (d. 1908) claimed to be the promised Messiah and Mahdi in a metaphorical sense. Ahmadis insist they are Muslims and follow the Qur'an, but their rejection of the finality of prophethood in the usual sense led Pakistan to declare them a non-Muslim minority in 1974 — the clearest case where a state, not the community, draws the boundary.",
+      ru: "Мирза Гулам Ахмад (ум. 1908) заявил, что является обещанным Мессией и Махди в метафорическом смысле. Ахмади настаивают, что они мусульмане и следуют Корану, но их отрицание обычного понимания завершённости пророчества привело к тому, что в 1974 году Пакистан объявил их немусульманским меньшинством — яснейший случай, когда границу проводит государство, а не община.",
+    },
+    deep: {
+      en: "The movement split in 1914 over the nature of Ghulam Ahmad's claims and the institution of the caliphate. The Ahmadiyya Muslim Community (Qadiani) is led by a caliph and is the larger body; the Lahore Ahmadiyya Movement emphasises the founder as a reformer rather than a prophet. Ahmadis face legal restrictions in Pakistan and persecution in parts of South Asia, and are active in missionary work in Africa and the West.",
+      ru: "В 1914 году движение раскололось по вопросу о характере притязаний Гулама Ахмада и института халифата. Ахмадийская мусульманская община (кадиани) во главе с халифом — крупнейшая часть; Лахорское ахмадийское движение рассматривает основателя как реформатора, а не пророка. Ахмади подвергаются правовым ограничениям в Пакистане и преследованиям в части Южной Азии, активно ведут миссионерство в Африке и на Западе.",
+    },
+    sources: [{ title: "Ahmadiyya — Wikipedia", url: W("Ahmadiyya"), kind: "encyclopedia" }],
+  },
+  {
+    id: "qadiani",
+    parentId: "ahmadiyya",
+    name: { en: "Ahmadiyya Muslim Community", ru: "Ахмадийская мусульманская община" },
+    altNames: ["Qadiani"],
+    kind: "denomination",
+    status: "contested",
+    era: "1914 CE onward",
+    place: { en: "Qadian, UK, Africa, South Asia", ru: "Кадиан, Великобритания, Африка, Южная Азия" },
+    glance: {
+      en: "The larger Ahmadi branch, led by a continuing caliphate.",
+      ru: "Крупнейшая ахмадийская ветвь во главе с продолжающимся халифатом.",
+    },
+    brief: {
+      en: "Holds that Mirza Ghulam Ahmad was a prophet in a subordinate sense and that the caliphate continues his authority. Headquartered in Qadian and later Rabwah, with a global missionary network and its own translation of the Qur'an.",
+      ru: "Считает, что Мирза Гулам Ахмад был пророком в подчинённом смысле, а халифат продолжает его власть. Штаб-квартира в Кадиане, затем в Рабве; глобальная миссионерская сеть и собственный перевод Корана.",
+    },
+    sources: [{ title: "Ahmadiyya Muslim Community — Wikipedia", url: W("Ahmadiyya_Muslim_Community"), kind: "encyclopedia" }],
+  },
+  {
+    id: "lahori",
+    parentId: "ahmadiyya",
+    name: { en: "Lahore Ahmadiyya Movement", ru: "Лахорское ахмадийское движение" },
+    kind: "denomination",
+    status: "contested",
+    era: "1914 CE onward",
+    place: { en: "Lahore, global", ru: "Лахор, весь мир" },
+    glance: {
+      en: "The smaller Ahmadi branch, treating the founder as a reformer, not a prophet.",
+      ru: "Меньшая ахмадийская ветвь, считающая основателя реформатором, а не пророком.",
+    },
+    brief: {
+      en: "Founded by Muhammad Ali and Khwaja Kamal-ud-Din. It defends the finality of prophethood and reads Ghulam Ahmad's claims as those of a mujaddid (renewer). Its English Qur'an translation circulated widely in the early 20th century.",
+      ru: "Основано Мухаммадом Али и Хваджой Камаль-уд-Дином. Защищает завершённость пророчества и трактует притязания Гулама Ахмада как притязания муджаддида (обновителя). Его английский перевод Корана широко ходил в начале XX века.",
+    },
+    sources: [{ title: "Lahore Ahmadiyya Movement — Wikipedia", url: W("Lahore_Ahmadiyya_Movement"), kind: "encyclopedia" }],
+  },
+  {
+    id: "quranism",
+    parentId: "modern_movements",
+    name: { en: "Quranism", ru: "Коранизм" },
+    altNames: ["Qur'an-only Islam"],
+    kind: "movement",
+    status: "contested",
+    era: "19th–20th c. CE",
+    place: { en: "India, Egypt, United States, global", ru: "Индия, Египет, США, весь мир" },
+    glance: {
+      en: "Muslims who treat the Qur'an as the sole authoritative scripture, rejecting hadith.",
+      ru: "Мусульмане, считающие Коран единственным авторитетным Писанием и отвергающие хадисы.",
+    },
+    brief: {
+      en: "Roots in 19th-century India (Abdullah Chakralawi) and Egypt, with later figures such as Rashad Khalifa. Quranists vary widely: some keep the five prayers and fast, others reconstruct practice from the text alone. Mainstream Sunni and Shia authorities generally treat the position as outside accepted doctrine, hence 'contested'.",
+      ru: "Корни в Индии XIX века (Абдулла Чакралави) и Египте, позднее — Рашад Халифа. Кораниты очень разные: одни сохраняют пять молитв и пост, другие реконструируют практику только из текста. Основные суннитские и шиитские авторитеты обычно считают эту позицию выходящей за пределы принятого вероучения, отсюда статус «спорная».",
+    },
+    sources: [{ title: "Quranism — Wikipedia", url: W("Quranism"), kind: "encyclopedia" }],
+  },
+  {
+    id: "nation_of_islam",
+    parentId: "modern_movements",
+    name: { en: "Nation of Islam", ru: "Нация ислама" },
+    kind: "movement",
+    status: "contested",
+    era: "1930 CE",
+    place: { en: "United States", ru: "США" },
+    glance: {
+      en: "A Black American movement with a theology distinct from mainstream Islam.",
+      ru: "Чернокожее американское движение с богословием, отличным от основного ислама.",
+    },
+    brief: {
+      en: "Founded in Detroit around Wallace Fard Muhammad and led by Elijah Muhammad. It taught that Fard was God incarnate and Elijah his messenger — claims incompatible with mainstream Islam. After 1975 Warith Deen Mohammed moved most followers toward Sunni Islam; Louis Farrakhan rebuilt the NOI in 1978.",
+      ru: "Основана в Детройте вокруг Уоллеса Фарда Мухаммада и возглавлена Элайджей Мухаммадом. Учила, что Фард — воплощение Бога, а Элайджа — его посланник, что несовместимо с основным исламом. После 1975 года Уарит Дин Мухаммад увёл большинство последователей к суннизму; Луис Фаррахан в 1978 году воссоздал NOI.",
+    },
+    sources: [{ title: "Nation of Islam — Wikipedia", url: W("Nation_of_Islam"), kind: "encyclopedia" }],
+  },
+  {
+    id: "moorish_science",
+    parentId: "modern_movements",
+    name: { en: "Moorish Science Temple", ru: "Мавританский научный храм" },
+    kind: "movement",
+    status: "contested",
+    era: "1913 CE",
+    place: { en: "Newark, United States", ru: "Ньюарк, США" },
+    glance: {
+      en: "An early Black American religious movement blending Islam, nationalism and esotericism.",
+      ru: "Раннее чернокожее американское религиозное движение, смешивавшее ислам, национализм и эзотерику.",
+    },
+    brief: {
+      en: "Founded by Noble Drew Ali, who taught that African Americans were 'Moorish' and belonged to a suppressed Asiatic nation. Its scripture, the Circle Seven Koran, is not the Qur'an. It influenced the Nation of Islam and later Black religious movements.",
+      ru: "Основан Ноблом Дрю Али, учившим, что афроамериканцы — «мавры» и принадлежат подавленной азиатской нации. Его писание, «Коран семи кругов», — не Коран. Движение повлияло на «Нацию ислама» и позднейшие чёрные религиозные движения.",
+    },
+    sources: [{ title: "Moorish Science Temple of America — Wikipedia", url: W("Moorish_Science_Temple_of_America"), kind: "encyclopedia" }],
+  },
+  {
+    id: "mahdavia",
+    parentId: "modern_movements",
+    name: { en: "Mahdavia", ru: "Махдавия" },
+    kind: "movement",
+    status: "contested",
+    era: "15th c. CE",
+    place: { en: "India, Pakistan", ru: "Индия, Пакистан" },
+    glance: {
+      en: "A small Indian movement treating Syed Muhammad Jaunpuri as the Mahdi.",
+      ru: "Небольшое индийское движение, считающее Сайида Мухаммада Джаунпури Махди.",
+    },
+    brief: {
+      en: "Founded around 1495 when Jaunpuri (d. 1505) declared himself the Mahdi during a pilgrimage. The community keeps Sunni-style prayer but adds distinctive practices, and remains small and largely endogamous in Gujarat and Sindh.",
+      ru: "Основано около 1495 года, когда Джаунпури (ум. 1505) объявил себя Махди во время паломничества. Община сохраняет суннитскую молитву, но добавляет особые практики; остаётся небольшой и в основном эндогамной в Гуджарате и Синде.",
+    },
+    sources: [{ title: "Mahdavia — Wikipedia", url: W("Mahdavia"), kind: "encyclopedia" }],
+  },
+  {
+    id: "non_denominational",
+    parentId: "modern_movements",
+    name: { en: "Non-denominational Muslims", ru: "Внеконфессиональные мусульмане" },
+    kind: "current",
+    status: "extant",
+    era: "20th–21st c. CE",
+    place: { en: "Global", ru: "Весь мир" },
+    glance: {
+      en: "Muslims who identify simply as Muslim rather than with a branch.",
+      ru: "Мусульмане, называющие себя просто мусульманами, без принадлежности к ветви.",
+    },
+    brief: {
+      en: "Survey work suggests a large share of Muslims — sometimes estimated near a fifth — do not identify with Sunni, Shia or another label. This is a self-description category, not an organisation, and it is the strongest practical argument against treating Islam as a two-branch tree.",
+      ru: "Опросы показывают, что значительная доля мусульман — иногда около пятой части — не относят себя ни к суннитам, ни к шиитам, ни к иной ветви. Это категория самоописания, а не организация, и сильнейший практический аргумент против представления ислама деревом из двух ветвей.",
+    },
+    sources: [{ title: "Non-denominational Muslim — Wikipedia", url: W("Non-denominational_Muslim"), kind: "encyclopedia" }],
+  },
+  {
+    id: "islamic_modernism",
+    parentId: "modern_movements",
+    name: { en: "Islamic modernism", ru: "Исламский модернизм" },
+    kind: "current",
+    status: "extant",
+    era: "19th–20th c. CE",
+    place: { en: "Egypt, India, Iran, Indonesia", ru: "Египет, Индия, Иран, Индонезия" },
+    glance: {
+      en: "Reformist thought that reads scripture through reason, science and historical context.",
+      ru: "Реформистская мысль, читающая Писание через разум, науку и исторический контекст.",
+    },
+    brief: {
+      en: "From al-Afghani and Muhammad Abduh to Iqbal and Fazlur Rahman, modernists argue that Islam's rational and ethical core is compatible with modernity, and that later legal accretions can be revisited. It is a tendency across denominations rather than a separate community.",
+      ru: "От аль-Афгани и Мухаммада Абдо до Икбала и Фазлура Рахмана модернисты утверждают, что рациональное и этическое ядро ислама совместимо с современностью, а позднейшие правовые наслоения можно пересматривать. Это тенденция в разных конфессиях, а не отдельная община.",
+    },
+    sources: [{ title: "Islamic modernism — Wikipedia", url: W("Islamic_modernism"), kind: "encyclopedia" }],
+  },
+];
+
+export const OFFSHOOTS: Branch[] = [
+  {
+    id: "offshoots",
+    parentId: "islam",
+    name: { en: "Offshoots and neighbours", ru: "Ответвления и соседи" },
+    kind: "current",
+    status: "separate",
+    era: "11th–19th c. CE",
+    place: { en: "Levant, Iran, Iraq", ru: "Левант, Иран, Ирак" },
+    glance: {
+      en: "Religions that grew out of Islamic milieus and now identify separately.",
+      ru: "Религии, выросшие из исламской среды и ныне определяющие себя отдельно.",
+    },
+    brief: {
+      en: "The Druze and the Bahá'í Faith emerged from Ismaili and Shaykhi/Babi contexts respectively, but neither community identifies as Muslim today. They belong on the map because the historical connection is real; they are not listed as branches of Islam.",
+      ru: "Друзы и бахаи возникли соответственно из исмаилитской и шейхитско-бабитской среды, но сегодня ни одна из общин не считает себя мусульманской. Они на карте, потому что историческая связь реальна; но они не перечислены как ветви ислама.",
+    },
+    sources: [{ title: "Islamic schools and branches § Offshoots — Wikipedia", url: W("Islamic_schools_and_branches"), kind: "encyclopedia" }],
+  },
+  {
+    id: "druze",
+    parentId: "offshoots",
+    name: { en: "Druze", ru: "Друзы" },
+    kind: "offshoot",
+    status: "separate",
+    era: "11th c. CE",
+    place: { en: "Lebanon, Syria, Israel", ru: "Ливан, Сирия, Израиль" },
+    glance: {
+      en: "A closed monotheistic community that began as an Ismaili movement.",
+      ru: "Закрытая монотеистическая община, начавшаяся как исмаилитское движение.",
+    },
+    brief: {
+      en: "Formed around the Fatimid caliph al-Hakim bi-Amr Allah (d. 1021) and the teaching of Hamza ibn Ali. Druze doctrine includes reincarnation and a closed canon; there is no conversion, and the community does not identify as Muslim. It is concentrated in Mount Lebanon, the Syrian Jabal al-Druze and northern Israel.",
+      ru: "Сложилась вокруг фатимидского халифа аль-Хакима би-Амр Аллаха (ум. 1021) и учения Хамзы ибн Али. Друзское вероучение включает переселение душ и закрытый канон; прозелитизма нет, и община не считает себя мусульманской. Сосредоточена в Горном Ливане, сирийском Джебель-эд-Друзе и северном Израиле.",
+    },
+    sources: [{ title: "Druze — Wikipedia", url: W("Druze"), kind: "encyclopedia" }],
+  },
+  {
+    id: "babism",
+    parentId: "offshoots",
+    name: { en: "Bábism", ru: "Бабизм" },
+    kind: "offshoot",
+    status: "extinct",
+    era: "1844–1852 CE",
+    place: { en: "Qajar Iran", ru: "Каджарский Иран" },
+    glance: {
+      en: "A messianic movement from the Shaykhi milieu that abrogated Islamic law.",
+      ru: "Мессианское движение из шейхитской среды, отменившее исламский закон.",
+    },
+    brief: {
+      en: "The Báb (d. 1850) declared himself the promised one and produced a new scripture, the Bayan, superseding the Qur'anic dispensation. After his execution and the suppression of his followers, most survivors followed Baha'u'llah into what became the Bahá'í Faith.",
+      ru: "Баб (ум. 1850) объявил себя обещанным и создал новое Писание — «Байан», заменяющее коранический цикл. После его казни и подавления последователей большинство уцелевших пошло за Бахауллой в то, что стало верой бахаи.",
+    },
+    sources: [{ title: "Bábism — Wikipedia", url: W("B%C3%A1bism"), kind: "encyclopedia" }],
+  },
+  {
+    id: "bahai",
+    parentId: "offshoots",
+    name: { en: "Bahá'í Faith", ru: "Вера бахаи" },
+    kind: "offshoot",
+    status: "separate",
+    era: "1863 CE onward",
+    place: { en: "Iran, global", ru: "Иран, весь мир" },
+    glance: {
+      en: "An independent world religion that grew from Babism, teaching the unity of religions.",
+      ru: "Самостоятельная мировая религия, выросшая из бабизма и учащая о единстве религий.",
+    },
+    brief: {
+      en: "Founded by Bahá'u'lláh (d. 1892), who taught that the world's religions are successive stages of one revelation and that humanity is now one family. Bahá'ís do not identify as Muslims and are not accepted as such in Iran or by mainstream Islamic authorities; the atlas lists the faith as a neighbour, not a branch.",
+      ru: "Основана Бахауллой (ум. 1892), учившим, что мировые религии — последовательные этапы одного Откровения, а человечество ныне единая семья. Бахаи не считают себя мусульманами, и в Иране и у основных исламских авторитетов их таковыми не признают; атлас перечисляет веру как соседа, а не ветвь.",
+    },
+    sources: [{ title: "Bahá'í Faith — Wikipedia", url: W("Bah%C3%A1%CA%BC%C3%AD_Faith"), kind: "encyclopedia" }],
+  },
+];

@@ -1,13 +1,15 @@
 {
   "name": "ontological-compass",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "generate-mermaid": "python3 scripts/generate-mermaid.py"
+    "generate-mermaid": "python3 scripts/generate-mermaid.py",
+    "validate:atlas": "tsx scripts/validate-atlas.ts",
+    "prebuild": "tsx scripts/validate-atlas.ts"
   },
   "dependencies": {
     "framer-motion": "^13.1.0",

@@ -333,6 +333,16 @@ export default function QuestionCard() {
         </h2>
         {node.help && <p className="text-sm text-slate-400 mb-6 italic">{node.help[lang]}</p>}
 
+        {node.cta && (
+          <a
+            href={node.cta.href.replace("{locale}", lang)}
+            className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-amber-500/30 bg-amber-500/5 px-4 py-3 text-sm text-amber-200 transition-colors hover:border-amber-400/60 hover:bg-amber-500/10"
+          >
+            <span>{node.cta.label[lang]}</span>
+            <span aria-hidden className="text-amber-400">→</span>
+          </a>
+        )}
+
         <div className="flex flex-col gap-3">
           {/* Regular choices */}
           {regularChoices.map((opt) => (

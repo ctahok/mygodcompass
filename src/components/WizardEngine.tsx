@@ -8,6 +8,7 @@
 //   Bottom    : Back button (path history) + FamilyTree visualization
 // ============================================================
 
+import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { motion, AnimatePresence } from "framer-motion";
 import SpiritAnimal from "./SpiritAnimal";
@@ -22,7 +23,8 @@ import { useWizard, isAtTerminal } from "@/store/wizardStore";
 import { useState } from "react";
 
 export default function WizardEngine() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const atlasLang = (i18n.language || "en").slice(0, 2);
   const path = useWizard((s) => s.path);
   const begun = useWizard((s) => s.begun);
   const begin = useWizard((s) => s.begin);
@@ -109,6 +111,14 @@ export default function WizardEngine() {
               >
                 {t("app.start")}
               </button>
+              <div className="mt-5">
+                <Link
+                  href={`/${atlasLang}/atlas`}
+                  className="text-sm text-amber-500/80 underline-offset-4 transition-colors hover:text-amber-300 hover:underline"
+                >
+                  {t("app.browseAtlas") || "Browse the Atlas →"}
+                </Link>
+              </div>
             </motion.div>
           )}
         </AnimatePresence>

@@ -1,0 +1,191 @@
+import type { Branch } from "../types";
+
+const W = (slug: string) => `https://en.wikipedia.org/wiki/${slug}`;
+
+export const SUFISM: Branch[] = [
+  {
+    id: "sufism",
+    parentId: "islam",
+    name: { en: "Sufism", ru: "Суфизм" },
+    altNames: ["Tasawwuf"],
+    kind: "current",
+    status: "contested",
+    era: "8th c. CE onward",
+    place: { en: "Across the Muslim world", ru: "По всему мусульманскому миру" },
+    glance: {
+      en: "Islam's mystical and ascetic dimension, organised in orders rather than denominations.",
+      ru: "Мистическое и аскетическое измерение ислама, организованное в ордена, а не конфессии.",
+    },
+    brief: {
+      en: "Sufis seek inner purification and direct experience of God through a teacher (shaykh), a chain of transmission (silsila), and remembrance (dhikr). Sufism cuts across Sunni and Shia Islam: the atlas therefore treats it as a transversal current, not a sect, while listing its major orders as children.",
+      ru: "Суфии ищут внутреннего очищения и непосредственного опыта Бога через наставника (шейха), цепь передачи (силсила) и поминание (зикр). Суфизм пересекает суннизм и шиизм: поэтому атлас рассматривает его как сквозное течение, а не секту, перечисляя основные ордена как дочерние узлы.",
+    },
+    deep: {
+      en: "The word probably derives from suf (wool), the garment of early ascetics. From the 11th century, informal circles crystallised into tariqas with lodges, rules and lineages; al-Ghazali's reconciliation of Sufism with Sunni theology made it respectable, while Ibn Arabi's metaphysics gave it a controversial philosophical vocabulary. Critics — from Ibn Taymiyya to modern Salafis — object to saint veneration and monistic interpretations. The atlas marks it contested for that reason, not because its status as Muslim is in doubt.",
+      ru: "Слово, вероятно, происходит от суф (шерсть) — одежды ранних аскетов. С XI века неформальные кружки кристаллизовались в тарикаты с обителями, уставами и линиями; примирение суфизма с суннитским богословием у аль-Газали сделало его респектабельным, а метафизика Ибн Араби дала ему спорный философский язык. Критики — от Ибн Таймийи до современных салафитов — возражают против почитания святых и монистических толкований. Поэтому атлас отмечает его как спорный, а не потому, что сомневается в его мусульманском статусе.",
+    },
+    sources: [{ title: "Sufism — Wikipedia", url: W("Sufism"), kind: "encyclopedia" }],
+  },
+  {
+    id: "qadiri",
+    parentId: "sufism",
+    name: { en: "Qadiriyya", ru: "Кадирийя" },
+    kind: "order",
+    status: "extant",
+    era: "12th c. CE",
+    place: { en: "Baghdad, then worldwide", ru: "Багдад, затем весь мир" },
+    glance: {
+      en: "One of the oldest and most widespread Sufi orders, founded by Abd al-Qadir al-Jilani.",
+      ru: "Один из старейших и самых распространённых суфийских орденов, основанный Абд аль-Кадиром аль-Джилани.",
+    },
+    brief: {
+      en: "Abd al-Qadir al-Jilani (d. 1166) was a Hanbali preacher in Baghdad whose followers organised a tariqa after his death. It spread from Morocco to India and China, and has no distinctive doctrine beyond mainstream Islam — its identity is the silsila and the practice of dhikr.",
+      ru: "Абд аль-Кадир аль-Джилани (ум. 1166) был ханбалитским проповедником в Багдаде, и его последователи организовали тарикат после его смерти. Орден распространился от Марокко до Индии и Китая и не имеет особой доктрины за пределами основного ислама — его идентичность составляют силсила и практика зикра.",
+    },
+    sources: [{ title: "Qadiriyya — Wikipedia", url: W("Qadiriyya"), kind: "encyclopedia" }],
+  },
+  {
+    id: "naqshbandi",
+    parentId: "sufism",
+    name: { en: "Naqshbandiyya", ru: "Накшбандийя" },
+    kind: "order",
+    status: "extant",
+    era: "14th c. CE",
+    place: { en: "Bukhara, Central Asia, South Asia, Turkey", ru: "Бухара, Средняя Азия, Южная Азия, Турция" },
+    glance: {
+      en: "A sober Central Asian order known for silent dhikr and a chain traced through Abu Bakr.",
+      ru: "Строгий среднеазиатский орден, известный молчаливым зикром и цепью, восходящей к Абу Бакру.",
+    },
+    brief: {
+      en: "Founded by Baha al-Din Naqshband (d. 1389). Unlike most orders, its silsila runs through the first caliph rather than Ali — a point of Sunni identity. Its Khalidi branch became influential in the Ottoman lands and the Caucasus; it is also the order most associated with political activism in modern Central Asia.",
+      ru: "Основан Баха ад-Дином Накшбандом (ум. 1389). В отличие от большинства орденов, его силсила идёт через первого халифа, а не через Али, — знак суннитской идентичности. Ветвь халидийя усилилась в османских землях и на Кавказе; это также орден, наиболее связанный с политической активностью в современной Средней Азии.",
+    },
+    sources: [{ title: "Naqshbandi — Wikipedia", url: W("Naqshbandi"), kind: "encyclopedia" }],
+  },
+  {
+    id: "shadhili",
+    parentId: "sufism",
+    name: { en: "Shadhiliyya", ru: "Шазилийя" },
+    kind: "order",
+    status: "extant",
+    era: "13th c. CE",
+    place: { en: "Morocco, Egypt, North Africa", ru: "Марокко, Египет, Северная Африка" },
+    glance: {
+      en: "A North African order that insists on ordinary work and orthodox scholarship.",
+      ru: "Североафриканский орден, настаивающий на обычном труде и ортодоксальной учёности.",
+    },
+    brief: {
+      en: "Founded by Abu al-Hasan al-Shadhili (d. 1258). It rejects monastic seclusion, requires its members to keep their professions, and produced major jurists. Its offshoots include the Darqawa and the Nasiriyya, and it remains strong in Egypt and the Maghreb.",
+      ru: "Основан Абу аль-Хасаном аш-Шазили (ум. 1258). Отвергает монашеское уединение, требует от членов сохранять профессии и дал крупных факихов. Его ответвления включают даркаву и насирийю; орден силён в Египте и Магрибе.",
+    },
+    sources: [{ title: "Shadhili — Wikipedia", url: W("Shadhili"), kind: "encyclopedia" }],
+  },
+  {
+    id: "chishti",
+    parentId: "sufism",
+    name: { en: "Chishtiyya", ru: "Чиштийя" },
+    kind: "order",
+    status: "extant",
+    era: "12th c. CE",
+    place: { en: "Afghanistan, India, Pakistan", ru: "Афганистан, Индия, Пакистан" },
+    glance: {
+      en: "The South Asian order of shrines, poetry and qawwali music.",
+      ru: "Южноазиатский орден святынь, поэзии и музыки каввали.",
+    },
+    brief: {
+      en: "Brought to India by Mu'in al-Din Chishti (d. 1236), whose shrine at Ajmer is a major pilgrimage site. Chishti practice embraces music (sama') and Urs festivals, making it a frequent target of reformist critique — and a central strand of South Asian Muslim culture.",
+      ru: "Принесён в Индию Муин ад-Дином Чишти (ум. 1236), чья усыпальница в Аджмере — крупный центр паломничества. Практика чишти включает музыку (сама) и праздники урс, что делает орден частой мишенью реформистской критики — и центральной нитью южноазиатской мусульманской культуры.",
+    },
+    sources: [{ title: "Chishti Order — Wikipedia", url: W("Chishti_Order"), kind: "encyclopedia" }],
+  },
+  {
+    id: "suhrawardi",
+    parentId: "sufism",
+    name: { en: "Suhrawardiyya", ru: "Сухравардийя" },
+    kind: "order",
+    status: "extant",
+    era: "12th c. CE",
+    place: { en: "Baghdad, India", ru: "Багдад, Индия" },
+    glance: {
+      en: "A Baghdad order that combined Sufi practice with close ties to the state.",
+      ru: "Багдадский орден, сочетавший суфийскую практику с тесными связями с государством.",
+    },
+    brief: {
+      en: "Founded by Abu al-Najib al-Suhrawardi (d. 1168) and organised by his nephew Umar (d. 1234), who served the Abbasid court. Its Indian branch was among the earliest Sufi orders in Bengal and the Punjab.",
+      ru: "Основан Абу ан-Наджибом ас-Сухраварди (ум. 1168) и организован его племянником Умаром (ум. 1234), служившим аббасидскому двору. Индийская ветвь была одним из первых суфийских орденов в Бенгалии и Пенджабе.",
+    },
+    sources: [{ title: "Suhrawardiyya — Wikipedia", url: W("Suhrawardiyya"), kind: "encyclopedia" }],
+  },
+  {
+    id: "mevlevi",
+    parentId: "sufism",
+    name: { en: "Mevleviyya", ru: "Мевлевийя" },
+    kind: "order",
+    status: "extant",
+    era: "13th c. CE",
+    place: { en: "Konya, Anatolia", ru: "Конья, Анатолия" },
+    glance: {
+      en: "The order of Rumi, known for the whirling ceremony (sama).",
+      ru: "Орден Руми, известный кружащейся церемонией (сама).",
+    },
+    brief: {
+      en: "Formed after the death of Jalal al-Din Rumi (d. 1273) in Konya. Its sama ritual — whirling dervishes — became an emblem of Turkish culture; the order was suppressed with all Sufi lodges in Turkey in 1925 and has since revived as a cultural and religious practice.",
+      ru: "Сложился после смерти Джалал ад-Дина Руми (ум. 1273) в Конье. Его ритуал сама — кружащиеся дервиши — стал символом турецкой культуры; в 1925 году орден был запрещён вместе со всеми суфийскими обителями Турции и с тех пор возродился как культурная и религиозная практика.",
+    },
+    sources: [{ title: "Mevlevi Order — Wikipedia", url: W("Mevlevi_Order"), kind: "encyclopedia" }],
+  },
+  {
+    id: "tijani",
+    parentId: "sufism",
+    name: { en: "Tijaniyya", ru: "Тиджанийя" },
+    kind: "order",
+    status: "extant",
+    era: "18th c. CE",
+    place: { en: "Fez, West Africa", ru: "Фес, Западная Африка" },
+    glance: {
+      en: "A West African order founded in Fez, strong in Senegal and Nigeria.",
+      ru: "Западноафриканский орден, основанный в Фесе, силён в Сенегале и Нигерии.",
+    },
+    brief: {
+      en: "Founded by Ahmad al-Tijani (d. 1815), who taught a distinctive litany (wird) and claimed a direct spiritual lineage from the Prophet. It became the dominant order of the Senegambia and northern Nigeria, with a strong emphasis on the founder's baraka.",
+      ru: "Основан Ахмадом ат-Тиджани (ум. 1815), учившим особой литании (вирд) и заявлявшим о прямой духовной линии от Пророка. Стал доминирующим орденом Сенегамбии и северной Нигерии с сильным акцентом на бараке основателя.",
+    },
+    sources: [{ title: "Tijaniyyah — Wikipedia", url: W("Tijaniyyah"), kind: "encyclopedia" }],
+  },
+  {
+    id: "mouride",
+    parentId: "sufism",
+    name: { en: "Mouridiyya", ru: "Муридийя" },
+    kind: "order",
+    status: "extant",
+    era: "19th–20th c. CE",
+    place: { en: "Senegal, The Gambia, diaspora", ru: "Сенегал, Гамбия, диаспора" },
+    glance: {
+      en: "A Senegalese order built around work, discipline and the city of Touba.",
+      ru: "Сенегальский орден, построенный вокруг труда, дисциплины и города Туба.",
+    },
+    brief: {
+      en: "Founded by Amadou Bamba (d. 1927) under French colonial rule. Its ethos of labour as worship and its network of diaspora traders made it one of the most economically visible Sufi movements in the world.",
+      ru: "Основан Амаду Бамбой (ум. 1927) при французском колониальном правлении. Этос труда как поклонения и сеть диаспорных торговцев сделали его одним из самых экономически заметных суфийских движений мира.",
+    },
+    sources: [{ title: "Mouride — Wikipedia", url: W("Mouride"), kind: "encyclopedia" }],
+  },
+  {
+    id: "nimatullahi",
+    parentId: "sufism",
+    name: { en: "Nimatullahiyya", ru: "Ниматуллахийя" },
+    kind: "order",
+    status: "extant",
+    era: "14th c. CE",
+    place: { en: "Iran, India, diaspora", ru: "Иран, Индия, диаспора" },
+    glance: {
+      en: "The main Sufi order of Iran, revived in the 20th century in the West.",
+      ru: "Основной суфийский орден Ирана, возрождённый в XX веке на Западе.",
+    },
+    brief: {
+      en: "Traces to Shah Nimatullah Wali (d. 1431). After the 1979 revolution its leadership moved abroad; Javad Nurbakhsh's branch established khanaqahs in Europe and North America, making it the most visible Iranian Sufi order outside Iran.",
+      ru: "Восходит к Шаху Ниматулле Вали (ум. 1431). После революции 1979 года руководство переместилось за рубеж; ветвь Джавада Нурбахша основала ханаки в Европе и Северной Америке, сделав орден наиболее заметным иранским суфийским орденом за пределами Ирана.",
+    },
+    sources: [{ title: "Ni'matullahi — Wikipedia", url: W("Ni%27matullahi"), kind: "encyclopedia" }],
+  },
+];

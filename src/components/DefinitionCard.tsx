@@ -6,6 +6,7 @@
 // Social proof + Similar minds.
 // ============================================================
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -80,6 +81,14 @@ export default function DefinitionCard() {
             {t("app.restart")}
           </button>
         </div>
+
+        <Link
+          href={`/${lang}/atlas`}
+          className="mt-3 flex items-center justify-between rounded-xl border border-amber-500/25 bg-amber-500/5 px-5 py-3 text-sm text-amber-200 transition-colors hover:border-amber-400/50 hover:bg-amber-500/10"
+        >
+          <span>{t("app.browseAtlas") || "Browse the Atlas"}</span>
+          <span aria-hidden>→</span>
+        </Link>
       </div>
     </motion.div>
   );

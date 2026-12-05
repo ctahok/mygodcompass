@@ -31,6 +31,8 @@ export interface Node {
   /** Always offer unsure/not-my-frame/multiple/decline */
   universalChoices?: boolean;
   choices: Choice[];
+  /** Optional deep-link into the Atlas; {locale} is substituted at render time. */
+  cta?: { label: LocalizedText; href: string };
 }
 
 export interface Profile {
@@ -492,6 +494,14 @@ export const NODES: Record<string, Node> = {
     },
     responseMode: "multiple",
     universalChoices: true,
+    cta: {
+      label: {
+        en: "Open the full map — all 73 branches, with sources",
+        ru: "Открыть полную карту — все 73 ветви, с источниками",
+        az: "Tam xəritəni aç — bütün 73 budaq, mənbələrlə",
+      },
+      href: "/{locale}/atlas/islam",
+    },
     choices: [
       { id: "sunni", label: { en: "Sunni", ru: "Суннизм", az: "Sünnilik (Əhli-sünnə)" }, tags: ["sunni", "muslim"] },
       { id: "shia", label: { en: "Shia", ru: "Шиизм", az: "Şiəlik" }, tags: ["shia", "muslim"] },
