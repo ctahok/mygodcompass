@@ -1,6 +1,6 @@
 # The 73 branches of Islam — research note and upgrade plan
 
-Prepared 2026-12-04 for the Ontological Compass (v1.4.1 → v2.0).
+Prepared 2026-12-04 for the Ontological Compass (v1.4.1 → v3.1.0).
 Scope: what the "73" claim actually is, what the branches are, and how to represent
 them without turning a philosophy tool into a polemic.
 
@@ -123,7 +123,7 @@ Living families and their main subdivisions (the atlas backbone):
 7. **Compare, don't convert.** A comparison view shows two branches side by side on
    the same axes (succession, law, theology, esotericism, practice).
 
-## 6. What ships in v2.0 (this revamp)
+## 6. What ships in v3.1.0 (this revamp)
 
 - `src/data/atlas/` — typed tree, ~70 nodes, EN + RU authored, AZ falls back to EN
   with a visible badge.
@@ -136,7 +136,7 @@ Living families and their main subdivisions (the atlas backbone):
   sources, duplicate ids, or thin content.
 - Research + plan in `docs/` (this file).
 
-Phases after v2.0: (2) facet-based quiz instead of flat tradition pickers;
+Phases after v3.1.0: (2) facet-based quiz instead of flat tradition pickers;
 (3) Christianity/Judaism/Hindu/Buddhist atlases on the same schema; (4) reviewed AZ
 translations; (5) community source review.
 
