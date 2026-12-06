@@ -1,6 +1,8 @@
 # The Ontological Compass
 
 > A gamified journey to define your exact concept of God and ultimate reality — mapped through the history of philosophy and theology.
+>
+> 🌐 **Live Deployments**: [ontological-compass.vercel.app](https://ontological-compass.vercel.app) · [mygodcompass.vercel.app](https://mygodcompass.vercel.app) · [inancim.vercel.app](https://inancim.vercel.app) · [moyavera.vercel.app](https://moyavera.vercel.app)
 
 The Ontological Compass is a trilingual (English, Russian, Azerbaijani) interactive Next.js application that helps users articulate and explore their metaphysical convictions without imposing dogmatic labels.
 
@@ -139,11 +141,26 @@ npm run build
 
 ---
 
-## Deployment
+## Deployment & Vercel Domains
 
 The application is configured as a static export (`output: "export"` in `next.config.mjs`) compatible with:
 - **Vercel** (`vercel.json` provides strict Content Security Policy, X-Frame-Options, and security headers).
 - **GitHub Pages** (supports `NEXT_PUBLIC_BASE_PATH`).
+
+### Live Deployments & Aliases
+
+The project is deployed on Vercel with multiple production domains and localized aliases:
+
+| Domain / Alias | Purpose & Description | Routing / Target |
+|---|---|---|
+| [`ontological-compass.vercel.app`](https://ontological-compass.vercel.app) | **Canonical Production Domain** | Primary application entry |
+| [`mygodcompass.vercel.app`](https://mygodcompass.vercel.app) | **Repository Alias** | Canonical alias matching GitHub repo (`mygodcompass`) |
+| [`inancim.vercel.app`](https://inancim.vercel.app) | **Azerbaijani Localized Alias** | Meaning *"Inancım" (My Faith/Belief)* in Azerbaijani (redirects to main) |
+| [`moyavera.vercel.app`](https://moyavera.vercel.app) | **Russian Localized Alias** | Meaning *"Моя Вера" (My Faith)* in Russian (redirects to main) |
+| [`ontological-compass-github.vercel.app`](https://ontological-compass-github.vercel.app) | **GitHub CI/CD Deployment** | Automated production pipeline deployment |
+| [`musulmanin.vercel.app`](https://musulmanin.vercel.app) | **Quiz Sub-App Alias** | Dedicated entry point for the *"Who Wants to Become a Muslim?"* quiz |
+| [`onthological-compass.vercel.app`](https://onthological-compass.vercel.app) | **Typo Protection Alias** | Common spelling safeguard alias |
+| [`ontological-compass-ijs-projects-3352ddef.vercel.app`](https://ontological-compass-ijs-projects-3352ddef.vercel.app) | **Team Scope Alias** | Team deployment endpoint (`ijs-projects-3352ddef`) |
 
 ---
 

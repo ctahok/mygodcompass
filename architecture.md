@@ -178,9 +178,15 @@ The test launches headless Chrome, navigates to the app, simulates clicking the 
 
 ## 6. Deployment & Hosting Architecture
 
-### Vercel Configuration
+### Vercel Configuration & Aliases
 - **Canonical Production Domain**: `https://ontological-compass.vercel.app`
-- **Canonical Alias**: `https://mygodcompass.vercel.app`
+- **Canonical Repo Alias**: `https://mygodcompass.vercel.app`
+- **Azerbaijani Localized Alias**: `https://inancim.vercel.app`
+- **Russian Localized Alias**: `https://moyavera.vercel.app`
+- **GitHub CI/CD Alias**: `https://ontological-compass-github.vercel.app`
+- **Quiz Sub-App Alias**: `https://musulmanin.vercel.app`
+- **Typo Protection Alias**: `https://onthological-compass.vercel.app`
+- **Team Scope Alias**: `https://ontological-compass-ijs-projects-3352ddef.vercel.app`
 - **Project Name**: `ontological-compass` (Team: `ijs-projects-3352ddef`)
 - **Build Mode**: Static export (`next build` outputs to `out/`).
 - **Security Headers (`vercel.json`)**:
